@@ -35,10 +35,6 @@ Max file size: 65535 packets x 231 bytes ~= 15 MB. Received files go to
 
 Expected speed: 231/240 x 400 B/s ~= 385 B/s at best (about 23 KB/min), a bit less with re-sends and ACK waits.
 
-## Tests
-`./gradlew :loraTransfer:testDebugUnitTest` runs sender and receiver against each other over a simulated link with
-15-30 % frame loss, bit corruption, line noise and fragmented reads, and checks the rate limiter.
-
 ## Notes
 * The module must be in transparent (pass-through) UART mode. If your module needs AT configuration
   (air data rate, packet size, channel), do it before; both modules need the same settings and 240-byte packets.
