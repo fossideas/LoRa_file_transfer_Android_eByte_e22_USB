@@ -1,4 +1,4 @@
-# LoRa File Transfer (module `loraTransfer`) for Android and eByte E22 USB modules
+# LoRa File Transfer for Android and eByte E22 USB modules
 
 Android app built on top of usb-serial-for-android https://github.com/mik3y/usb-serial-for-android  
 Sends / receives files through a USB LoRa module
