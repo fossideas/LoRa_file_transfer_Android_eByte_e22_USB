@@ -36,8 +36,7 @@ Max file size: 65535 packets x 231 bytes ~= 15 MB. Received files go to
 Expected speed: 231/240 x 400 B/s ~= 385 B/s at best (about 23 KB/min), a bit less with re-sends and ACK waits.
 
 ## Notes
-* The module must be in transparent (pass-through) UART mode. If your module needs AT configuration
-  (air data rate, packet size, channel), do it before; both modules need the same settings and 240-byte packets.
+* Both modules need the same settings and 240-byte packets.
 * Screen is kept on during transfers; a foreground service would be the next step for background transfers.
 
 ## Contact
